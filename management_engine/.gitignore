@@ -1,0 +1,18 @@
+# Ignore the virtual environment (This is what has 6,000+ files!)
+venv/
+ENV/
+env/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local secret variables containing your PostgreSQL passwords
+.env
+*.env
+
+# IDE configurations
+.vscode/
+.idea/
